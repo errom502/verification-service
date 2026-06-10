@@ -1,4 +1,4 @@
-module verification-service
+module github.com/errom502/verification-service
 
 go 1.26.1
 
