@@ -3,7 +3,8 @@ package repository
 import (
 	"context"
 	"fmt"
-	"verification-service/internal/entity"
+
+	"github.com/errom502/verification-service/internal/entity"
 
 	"github.com/google/uuid"
 )

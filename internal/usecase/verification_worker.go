@@ -5,9 +5,10 @@ import (
 	"errors"
 	"fmt"
 	"time"
-	"verification-service/internal/entity"
-	"verification-service/internal/source/pgsql"
-	"verification-service/internal/tools"
+
+	"github.com/errom502/verification-service/internal/entity"
+	"github.com/errom502/verification-service/internal/source/pgsql"
+	"github.com/errom502/verification-service/internal/tools"
 
 	"go.uber.org/zap"
 )

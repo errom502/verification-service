@@ -5,8 +5,9 @@ import (
 	"fmt"
 	"net"
 	"time"
-	presenter "verification-service/internal/api/grpc/presenter"
-	"verification-service/internal/tools"
+
+	presenter "github.com/errom502/verification-service/internal/api/grpc/presenter"
+	"github.com/errom502/verification-service/internal/tools"
 
 	verificationv1 "github.com/errom502/protolib/gen/verification-service/v1"
 	grpcMiddlewareRecovery "github.com/grpc-ecosystem/go-grpc-middleware/recovery"

@@ -2,9 +2,10 @@ package presenter
 
 import (
 	"fmt"
-	"verification-service/internal/dto"
-	"verification-service/internal/entity"
-	"verification-service/internal/shared"
+
+	"github.com/errom502/verification-service/internal/dto"
+	"github.com/errom502/verification-service/internal/entity"
+	"github.com/errom502/verification-service/internal/shared"
 
 	verificationv1 "github.com/errom502/protolib/gen/verification-service/v1"
 	"github.com/google/uuid"

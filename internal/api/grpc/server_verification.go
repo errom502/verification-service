@@ -3,9 +3,10 @@ package grpc
 import (
 	"context"
 	"errors"
-	"verification-service/internal/dto"
-	"verification-service/internal/shared"
-	"verification-service/internal/usecase"
+
+	"github.com/errom502/verification-service/internal/dto"
+	"github.com/errom502/verification-service/internal/shared"
+	"github.com/errom502/verification-service/internal/usecase"
 
 	verificationv1 "github.com/errom502/protolib/gen/verification-service/v1"
 	"github.com/google/uuid"

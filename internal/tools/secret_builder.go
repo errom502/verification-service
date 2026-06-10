@@ -4,8 +4,9 @@ import (
 	"crypto/rand"
 	"encoding/base64"
 	"fmt"
-	"verification-service/internal/entity"
-	"verification-service/internal/shared"
+
+	"github.com/errom502/verification-service/internal/entity"
+	"github.com/errom502/verification-service/internal/shared"
 )
 
 const (

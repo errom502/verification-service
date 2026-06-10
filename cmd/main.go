@@ -10,10 +10,10 @@ import (
 	"runtime"
 	"syscall"
 	"time"
-	"verification-service/cmd/config"
-	"verification-service/internal/app"
-	"verification-service/internal/tools"
 
+	"github.com/errom502/verification-service/cmd/config"
+	"github.com/errom502/verification-service/internal/app"
+	"github.com/errom502/verification-service/internal/tools"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 )

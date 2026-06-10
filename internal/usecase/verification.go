@@ -5,11 +5,12 @@ import (
 	"errors"
 	"fmt"
 	"time"
-	"verification-service/internal/dto"
-	"verification-service/internal/entity"
-	"verification-service/internal/shared"
-	"verification-service/internal/source/pgsql"
-	"verification-service/internal/tools"
+
+	"github.com/errom502/verification-service/internal/dto"
+	"github.com/errom502/verification-service/internal/entity"
+	"github.com/errom502/verification-service/internal/shared"
+	"github.com/errom502/verification-service/internal/source/pgsql"
+	"github.com/errom502/verification-service/internal/tools"
 
 	"github.com/google/uuid"
 	"go.uber.org/zap"

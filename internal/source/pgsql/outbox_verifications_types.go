@@ -4,7 +4,8 @@ import (
 	"encoding/json"
 	"fmt"
 	"time"
-	"verification-service/internal/entity"
+
+	"github.com/errom502/verification-service/internal/entity"
 
 	"github.com/google/uuid"
 )

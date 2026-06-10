@@ -7,8 +7,9 @@ import (
 	"fmt"
 	"testing"
 	"time"
-	"verification-service/internal/entity"
-	"verification-service/internal/tools"
+
+	"github.com/errom502/verification-service/internal/entity"
+	"github.com/errom502/verification-service/internal/tools"
 
 	"github.com/DATA-DOG/go-sqlmock"
 	"github.com/google/uuid"

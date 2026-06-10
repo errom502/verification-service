@@ -4,8 +4,9 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"verification-service/internal/entity"
-	"verification-service/internal/tools"
+
+	"github.com/errom502/verification-service/internal/entity"
+	"github.com/errom502/verification-service/internal/tools"
 
 	"github.com/nats-io/nats.go/jetstream"
 )

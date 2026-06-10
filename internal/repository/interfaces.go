@@ -3,8 +3,9 @@ package repository
 import (
 	"context"
 	"time"
-	"verification-service/internal/dto"
-	"verification-service/internal/entity"
+
+	"github.com/errom502/verification-service/internal/dto"
+	"github.com/errom502/verification-service/internal/entity"
 
 	"github.com/google/uuid"
 )

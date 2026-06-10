@@ -5,7 +5,8 @@ import (
 	"errors"
 	"fmt"
 	"time"
-	"verification-service/internal/tools"
+
+	"github.com/errom502/verification-service/internal/tools"
 
 	"go.uber.org/zap"
 )

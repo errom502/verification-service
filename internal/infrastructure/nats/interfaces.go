@@ -2,7 +2,8 @@ package nats
 
 import (
 	"context"
-	"verification-service/internal/entity"
+
+	"github.com/errom502/verification-service/internal/entity"
 )
 
 type VerificationHandler interface {
